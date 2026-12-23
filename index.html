@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dina Sallam, The Untold Tales</title>
+  <meta name="description" content="Untold Tales: jewelry by Dina Sallam. the Beings in Context collection, inspired by Al Amarna. 925 sterling silver, 14K gold plating and gemstones." />
+  <meta name="theme-color" content="#f0eee9" />
+  <link rel="icon" href="/dina-sallam/media/wt/seal-01.webp" /><link rel="apple-touch-icon" href="/dina-sallam/media/wt/seal-01.webp" />
+  <link rel="preload" href="/dina-sallam/fonts/BethanyElingston.otf" as="font" type="font/otf" crossorigin />
+  <script type="module" crossorigin src="/dina-sallam/assets/index-Bzk0FJEg.js"></script>
+  <link rel="stylesheet" crossorigin href="/dina-sallam/assets/index-DLoZl7uI.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- keyhole: the brand's arch-and-slot shape from the identity deck -->
+      <clipPath id="keyhole" clipPathUnits="objectBoundingBox">
+        <path d="M0.5,0 C0.69,0 0.84,0.12 0.84,0.27 C0.84,0.37 0.78,0.45 0.69,0.5 L0.86,0.97 Q0.87,1 0.84,1 L0.16,1 Q0.13,1 0.14,0.97 L0.31,0.5 C0.22,0.45 0.16,0.37 0.16,0.27 C0.16,0.12 0.31,0 0.5,0 Z"/>
+      </clipPath>
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
+    </defs>
+  </svg>
+  <div class="grain" aria-hidden="true"><svg width="100%" height="100%"><rect width="100%" height="100%" filter="url(#grain)"/></svg></div>
+
+  <div class="topbar" role="region" aria-label="Services"><span data-topbar>Complimentary delivery anywhere in Egypt</span></div>
+  <header class="nav" data-theme="light">
+    <div class="nav__side">
+      <a href="#/" class="nav__home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7"/><path d="M6.5 9.5V20h11V9.5"/></svg><span class="nav__txt">Home</span></a>
+      <a href="#/contact" class="nav__txt">Contact us</a>
+      <button class="nav__icon" data-open-search aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+    </div>
+    <a href="#/" class="nav__mark" aria-label="Dina Sallam, home"><img src="/dina-sallam/brand/wordmark-ar.png" alt="دينا" /></a>
+    <div class="nav__side nav__side--r">
+      <a href="#/wishlist" class="nav__icon" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg><i data-wish-count></i></a>
+      <button class="nav__icon nav__bag" data-open-bag aria-label="Bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><i data-bag-count>0</i></button>
+      <button class="nav__menu" data-open-menu><span class="nav__burger"><b></b><b></b></span><span class="nav__txt">Menu</span></button>
+    </div>
+  </header>
+
+  <aside class="drawer" aria-hidden="true">
+    <div class="drawer__scrim" data-close-menu></div>
+    <nav class="drawer__panel" aria-label="Menu">
+      <div class="drawer__head"><span class="label">Menu</span><button data-close-menu class="label">Close</button></div>
+      <div class="drawer__main">
+        <a href="#/" class="display">Home</a>
+        <a href="#/collection" class="display">The collection</a>
+        <a href="#/tales" class="display">The Untold Tales</a>
+        <a href="#/map" class="display">Tale map</a>
+        <a href="#/about" class="display">The House</a>
+        <a href="#/wishlist" class="display">Wishlist</a>
+      </div>
+      <div class="drawer__pieces" data-drawer-pieces></div>
+      <div class="drawer__help">
+        <span class="label">May we help you?</span>
+        <a href="#/contact">Contact us</a><a href="#/contact?book=1">Book a private appointment</a><a href="#/faq">FAQ</a>
+        <a href="#/delivery">Delivery</a><a href="#/returns">Returns</a><a href="#/care">Jewellery care</a>
+      </div>
+    </nav>
+  </aside>
+
+  <div class="search" aria-hidden="true">
+    <div class="search__panel">
+      <div class="search__bar"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <input type="search" placeholder="Search the pieces, materials, tales" aria-label="Search" data-search-input />
+        <button class="label" data-close-search>Close</button></div>
+      <div class="search__results" data-search-results></div>
+    </div>
+  </div>
+
+  <div class="cookie" data-cookie hidden>
+    <p>This site keeps your bag, wishlist and this choice on your device. It uses no advertising or tracking cookies. <a href="#/privacy">Privacy and cookies</a></p>
+    <button class="btn btn--solid" data-cookie-ok>Understood</button>
+  </div>
+
+  <main id="app"></main>
+
+  <aside class="bag" aria-hidden="true">
+    <div class="bag__scrim" data-close-bag></div>
+    <div class="bag__panel" role="dialog" aria-label="Your bag">
+      <div class="bag__head"><span class="label">Your bag · <span data-bag-count-pad>0</span></span><button data-close-bag aria-label="Close">Close</button></div>
+      <div class="bag__items"></div>
+      <div class="bag__foot"></div>
+    </div>
+  </aside>
+
+
+</body>
+</html>
